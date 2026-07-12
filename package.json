@@ -1,1 +1,1 @@
-{"scripts":{"dev":"vite --host 0.0.0.0","build":"vite build"},"dependencies":{"vite":"latest"}}
+{"scripts":{"dev":"vite --host 0.0.0.0","build":"vite build && mkdir -p dist/menu && cp menu/index.html dist/menu/index.html && cp app.js styles.css dist/"},"dependencies":{"vite":"latest"}}
